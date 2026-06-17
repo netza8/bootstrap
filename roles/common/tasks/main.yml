@@ -6,15 +6,13 @@
 - name: Copy tmux config
   copy:
     src: "{{ role_path }}/files/dot_tmux.conf"
-    dest: "{{ user_home }}/.tmux.conf"
-    owner: "{{ target_user }}"
+    dest: ~/.tmux.conf
     mode: '0640'
   tags: dotfiles
 
 - name: Copy vimrc config
   copy:
     src: "{{ role_path }}/files/dot_vimrc"
-    dest: "{{ user_home }}/.vimrc"
-    owner: "{{ target_user }}"
+    dest: ~/.vimrc
     mode: '0640'
   tags: dotfiles
