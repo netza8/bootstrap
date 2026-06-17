@@ -1,0 +1,4 @@
+ansible_connection: local
+target_user: netza
+user_home: /home/netza
+harden: true
