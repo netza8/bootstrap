@@ -1,0 +1,38 @@
+
+set nocompatible
+filetype on
+filetype plugin on
+filetype indent on
+syntax on
+set mouse=a
+set nobackup
+set noswapfile
+set noerrorbells
+set updatetime=100
+
+set number
+set cursorline
+hi CursorLine cterm=none term=none
+hi CursorLine ctermbg=8 ctermfg=0
+hi CursorLineNr term=none cterm=none ctermbg=8
+hi LineNr ctermfg=2 ctermbg=none
+set scrolloff=8
+
+set shiftwidth=2 tabstop=2
+
+inoremap jk <esc>
+map  <Nop>
+map Print <Nop>
+imap [ []<left>
+imap ( ()<left>
+imap { {}<left>
+
+set incsearch
+set ignorecase
+set smartcase
+set showmatch
+set hlsearch
+
+set showcmd
+set showmode
+

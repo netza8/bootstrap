@@ -1,0 +1,72 @@
+#SPDX-License-Identifier: MIT-0
+---
+- name: Update and upgrade packages with pacman
+  community.general.pacman:
+    update_cache: true
+    upgrade: true
+  become: true
+  tags: packages
+  when: ansible_facts['os_family'] == "Archlinux"
+
+- name: Install core packages on Archlinux
+  community.general.pacman:
+    name:
+      - most
+      - sudo
+      - git
+      - tmux
+      - vim
+      - python
+      - tree
+      - wget
+      - zip
+      - unzip
+      - unrar
+      - lsof
+      - eza
+      - trash-cli
+      - curl
+      - net-tools
+    state: present
+  become: true
+  tags: packages
+  when: ansible_facts['os_family'] == "Archlinux"
+
+- name: Update apt cache
+  ansible.builtin.apt:
+    update_cache: true
+  become: true
+  tags: packages
+  when: ansible_facts['os_family'] == "Debian"
+
+- name: Run apt upgrade
+  ansible.builtin.apt:
+    upgrade: safe
+  become: true
+  tags: packages
+  when: ansible_facts['os_family'] == "Debian"
+
+- name: Install core packages on Debian
+  ansible.builtin.package:
+    name:
+      - most
+      - sudo
+      - git
+      - tmux
+      - vim
+      - python3
+      - tree
+      - wget
+      - zip
+      - unzip
+      - unrar
+      - jq
+      - lsof
+      - eza
+      - trash-cli
+      - curl
+      - net-tools
+    state: present
+  become: true
+  tags: packages
+  when: ansible_facts['os_family'] == "Debian"
