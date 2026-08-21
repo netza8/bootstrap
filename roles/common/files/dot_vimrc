@@ -13,9 +13,9 @@ set updatetime=100
 set number
 set cursorline
 hi CursorLine cterm=none term=none
-hi CursorLine ctermbg=8 ctermfg=0
+hi CursorLine ctermbg=8
 hi CursorLineNr term=none cterm=none ctermbg=8
-hi LineNr ctermfg=2 ctermbg=none
+hi LineNr ctermfg=8 ctermbg=none
 set scrolloff=8
 
 set shiftwidth=2 tabstop=2
